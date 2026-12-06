@@ -1,0 +1,41 @@
+/* Bramble & the Borrowed Moon — page chrome around the 1280x720 stage.
+   The game itself is drawn on the canvas; this only centres it. */
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background: #0e1428;
+  color: #f3e7c8;
+  font-family: Georgia, 'Times New Roman', serif;
+}
+
+#stage {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 12px;
+  box-sizing: border-box;
+}
+
+#game {
+  width: min(1280px, 96vw);
+  height: auto;
+  aspect-ratio: 1280 / 720;
+  display: block;
+  background: #1b2340;
+  border: 2px solid #c9a227;
+  border-radius: 8px;
+  box-shadow: 0 0 60px rgba(247, 230, 162, 0.12);
+  cursor: pointer;
+}
+
+#keys {
+  margin: 0;
+  font-size: 14px;
+  color: #b8c4d9;
+  text-align: center;
+}
